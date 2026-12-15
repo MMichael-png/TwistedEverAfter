@@ -39,4 +39,10 @@
 - At the end of each session, provide an updated progress summary for Michael to review and save.
 - Never assume an untested feature is complete.
 
+## Current Focus
+- Prototype #002 — Journal System V0.1 (guided development mode).
+- See DEV_PROGRESS.md for section status, known bugs and next steps.
+- Project content lives in /Game/TwistedEverAfter (Blueprints, Blueprints/AC, Blueprints/Structs, UI, Core/Inputs).
+- The player character is /Game/UE5Assets/FirstPerson/Blueprints/BP_FirstPersonCharacter.
+
 The goal is to develop Twisted Ever After while helping Michael become an independent game programmer.
