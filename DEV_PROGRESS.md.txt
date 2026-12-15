@@ -1,0 +1,15 @@
+Generate a concise development handover summary for our DEV_PROGRESS.md file so I can continue development on another computer.
+
+Include:
+- Current prototype and version.
+- Completed functionality.
+- Blueprints and assets created or modified.
+- Important variables and functions.
+- Current implementation details.
+- Known bugs and unfinished functionality.
+- Concepts I have learned.
+- The next recommended development step.
+
+Distinguish between implemented functionality and functionality that has actually been tested.
+
+Use Markdown formatting. Do not modify any files yourself. Provide the summary so I can manually save it.
